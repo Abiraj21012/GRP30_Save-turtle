@@ -163,3 +163,5 @@ No license information has been specified here. Please refer to the repository's
 ---
 
 **Protect marine life. Educate communities. Save turtles. 🐢🌊**
+
+<img width="325" height="183" alt="image" src="https://github.com/user-attachments/assets/d5ad1a2a-4c87-4086-be50-5d5ffeaaa50e" />
